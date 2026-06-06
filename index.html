@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+
+
+<body>
+   
+    <nav class="navbar">
+    <div class="nav-logo">KITAMOAUTO</div>
+    <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#lists">Featured</a></li>
+        <li><a href="#details">Cars</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>Your Road Starts Here</h1>
+                <p>Browse the finest sports cars in the Philippines</p>
+                <div class="hero-buttons">
+            <button class="cta-primary">Browse Cars</button>
+            <button class="cta-secondary">Learn More</button>
+        </div>
+            </div>
+        </section>
+
+
+        <section class="lists" id="lists">
+    <div class="details-content" id="details-content">
+       
+     
+
+           <div class="slider">
+            <button class="arrow" id="prev">❮</button>
+
+            <img id="carImage" src="nissan.png" alt="Nissan GT-R">
+
+            <button class="arrow" id="next">❯</button>
+        </div>
+
+        <h1 id="carName">Nissan GT-R</h1>
+        <p id="carModel">2024 Model</p>
+        <p id="carPrice">₱7,500,000</p>
+        
+
+    </div>
+    </div>
+    
+</section>
+
+       <section class="details" id="details">
+    <div class="list">
+        <h1>Car Details</h1>
+
+        <div class="card-container" id="card-container">
+        </div>
+
+    </div>
+</section>
+
+
+<section class="about" id="about">
+    <div class="about-content">
+        <h1>About Us</h1>
+        <p>We are a premier car dealership based in the Philippines, offering the finest selection of sports and luxury vehicles. Our passion for automobiles drives us to deliver the best experience for every customer.</p>
+
+        <div class="about-cards">
+
+            <div class="about-card">
+                <h2>🏆 Our Mission</h2>
+                <p>To provide world-class vehicles and exceptional service to every customer who walks through our doors.</p>
+            </div>
+
+            <div class="about-card">
+                <h2>👁️ Our Vision</h2>
+                <p>To be the most trusted and preferred car dealership in the Philippines.</p>
+            </div>
+
+            <div class="about-card">
+                <h2>❤️ Why Choose Us</h2>
+                <p>With years of experience, competitive pricing, and a dedicated team, we make car ownership easy and enjoyable.</p>
+            </div>
+
+        </div>
+
+        <div class="about-stats">
+            <div class="stat">
+                <h2>500+</h2>
+                <p>Cars Sold</p>
+            </div>
+            <div class="stat">
+                <h2>10+</h2>
+                <p>Years of Experience</p>
+            </div>
+            <div class="stat">
+                <h2>1,000+</h2>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat">
+                <h2>50+</h2>
+                <p>Car Brands</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="contact" id="contact">
+    <div class="contact-content">
+
+        <h1>Contact Us</h1>
+        <p>Have questions? We'd love to hear from you.</p>
+
+        <div class="contact-wrapper">
+
+            <!-- Left: Info -->
+            <div class="contact-info">
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <div>
+                        <h3>Address</h3>
+                        <p>7 Touge Pass, Akina Mountain, Gunma Prefecture, Japan</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+81 986 442 1234</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📧</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>sales@kitamoauto.jp</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">🕐</span>
+                    <div>
+                        <h3>Business Hours</h3>
+                       <p>Mon - Sun: 6:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <input type="text" placeholder="Subject">
+                <textarea rows="5" placeholder="Your Message"></textarea>
+                <button class="send-btn">Send Message</button>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+            
+
+          
+          </div>
+    </main>
+
+
+
+    
+<div id="modal" class="modal-overlay">
+    <div class="modal-box">
+
+        <button class="modal-close" id="modalClose">✕</button>
+
+        <img id="modalImage" src="" alt="">
+
+        <h2 id="modalName"></h2>
+        <p id="modalPrice"></p>
+
+        <div class="modal-specs">
+            <div class="spec-row">
+                <span class="spec-label">Brand</span>
+                <span class="spec-value" id="modalBrand"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Type</span>
+                <span class="spec-value" id="modalType"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Model</span>
+                <span class="spec-value" id="modalModel"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Engine</span>
+                <span class="spec-value" id="modalEngine"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Horsepower</span>
+                <span class="spec-value" id="modalHp"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Torque</span>
+                <span class="spec-value" id="modalTorque"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Transmission</span>
+                <span class="spec-value" id="modalTransmission"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Drivetrain</span>
+                <span class="spec-value" id="modalDrivetrain"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Top Speed</span>
+                <span class="spec-value" id="modalTopSpeed"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">0-100 km/h</span>
+                <span class="spec-value" id="modalAccel"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Color</span>
+                <span class="spec-value" id="modalColor"></span>
+            </div>
+            <div class="spec-row">
+                <span class="spec-label">Status</span>
+                <span class="spec-value" id="modalStatus"></span>
+            </div>
+        </div>
+
+    </div>
+</div>
+    <script src="script.js"></script>
+
+
+
+
+    <footer class="footer" id="contact">
+    
+
+    <div class="footer-bottom">
+        <p>© 2026 KITAMOAUTO. All rights reserved.</p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
